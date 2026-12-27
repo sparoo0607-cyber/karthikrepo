@@ -1,0 +1,70 @@
+/* Design Tokens — Illustrated Urban Editorial System */
+:root {
+  /* Light Theme Palette */
+  --bg-primary: #F3EBDD;
+  --bg-secondary: #D8C9B5;
+  --bg-surface: #FFFDF8;
+  --bg-elevated: #F7EFE1;
+  --bg-quote: #EFE3CF;
+
+  --text-primary: #242522;
+  --text-secondary: #484943;
+  --text-muted: #64635B;
+
+  --accent-teal: #557F7B;
+  --accent-teal-soft: #DCE7E5;
+  --accent-coral: #D98578;
+  --accent-coral-soft: #F3DCD7;
+  --accent-sage: #7A9468;
+
+  /* Thin Editorial Borders & Subtle Offset Shadows */
+  --ink: #242522;
+  --border-color: #242522;
+  --border-subtle: rgba(36, 37, 34, 0.16);
+  --border-width: 1.5px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-offset-sm: 2.5px 2.5px 0px #242522;
+  --shadow-offset-md: 4px 4px 0px #242522;
+  --shadow-offset-lg: 6px 6px 0px #242522;
+
+  /* Consistent Editorial Typography */
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-serif: 'DM Serif Display', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Motion */
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dark {
+  /* Dark Theme Palette */
+  --bg-primary: #171B20;
+  --bg-secondary: #202522;
+  --bg-surface: #202522;
+  --bg-elevated: #272D2A;
+  --bg-quote: #232926;
+
+  --text-primary: #F3EBDD;
+  --text-secondary: #B9B4AA;
+  --text-muted: #9A958B;
+
+  --accent-teal: #557F7B;
+  --accent-teal-soft: rgba(85, 127, 123, 0.22);
+  --accent-coral: #D98578;
+  --accent-coral-soft: rgba(217, 133, 120, 0.16);
+  --accent-sage: #7A9468;
+
+  /* Refined Dark Borders & Shadows */
+  --ink: #3D4541;
+  --border-color: #424A46;
+  --border-subtle: rgba(243, 235, 221, 0.12);
+  --shadow-offset-sm: 2.5px 2.5px 0px #0B0E11;
+  --shadow-offset-md: 4px 4px 0px #0B0E11;
+  --shadow-offset-lg: 6px 6px 0px #0B0E11;
+}

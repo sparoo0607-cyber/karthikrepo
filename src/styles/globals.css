@@ -1,0 +1,129 @@
+@import "tailwindcss";
+@import "./theme.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    transition: background-color var(--duration-base) var(--ease-editorial),
+      color var(--duration-base) var(--ease-editorial);
+  }
+
+  ::selection {
+    background-color: var(--accent-coral);
+    color: #242522;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.25rem;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--accent-coral);
+    outline-offset: 3px;
+  }
+}
+
+/* Typography Utilities */
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Tactile Editorial Surfaces */
+.ink-card {
+  background-color: var(--bg-surface);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-offset-md);
+  transition: transform var(--duration-fast) var(--ease-editorial),
+    box-shadow var(--duration-fast) var(--ease-editorial),
+    border-color var(--duration-base) var(--ease-editorial),
+    background-color var(--duration-base) var(--ease-editorial);
+}
+
+.ink-card-interactive:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #242522;
+}
+
+.dark .ink-card-interactive:hover {
+  box-shadow: 6px 6px 0px #0B0E11;
+  border-color: var(--accent-coral);
+}
+
+.ink-card-interactive:active {
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0px #242522;
+}
+
+.dark .ink-card-interactive:active {
+  box-shadow: 2px 2px 0px #0B0E11;
+}
+
+/* Slanted Graphic-Novel Section Label */
+.editorial-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--accent-coral);
+  color: #242522;
+  border: 1.5px solid var(--border-color);
+  border-radius: 6px;
+  padding: 0.3rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  box-shadow: var(--shadow-offset-sm);
+  transform: skewX(-5deg);
+}
+
+.editorial-tag > span {
+  transform: skewX(5deg);
+  display: inline-block;
+}
+
+/* Subtle Paper Grain Overlay */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.045'/%3E%3C/svg%3E");
+}
+
+.dark .paper-grain {
+  opacity: 0.4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
