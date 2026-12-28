@@ -22,7 +22,7 @@ export default function Hero() {
       </div>
 
       {/* Hero Foreground Layout */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[1600px] items-center px-6 pt-12 pb-10 sm:px-10 md:min-h-[82svh] md:py-16 md:pl-[11%] lg:min-h-[100svh] lg:pl-[12.5%] xl:pl-[13.5%]">
+      <div className="relative z-10 mx-auto flex w-full max-w-[1600px] items-center px-6 py-16 sm:px-10 sm:py-20 md:min-h-[82svh] md:py-16 md:pl-[11%] lg:min-h-[100svh] lg:pl-[12.5%] xl:pl-[13.5%]">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -102,21 +102,6 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      {/* Mobile Carefully Cropped Illustration */}
-      <div className="block md:hidden">
-        <div
-          role="img"
-          aria-label="Illustrated cozy developer workspace with desk lamp, books, laptop code editor, and city window"
-          className="block h-[270px] w-full border-t border-[#242522]/15 bg-cover bg-[position:76%_center] bg-no-repeat dark:hidden sm:h-[340px]"
-          style={{ backgroundImage: `url("${heroDayBg}")` }}
-        />
-        <div
-          role="img"
-          aria-label="Illustrated cozy nighttime developer workspace with warm desk lamp, books, glowing laptop code editor, and moonlit window"
-          className="hidden h-[270px] w-full border-t border-[#F3EBDD]/12 bg-cover bg-[position:76%_center] bg-no-repeat dark:block sm:h-[340px]"
-          style={{ backgroundImage: `url("${heroNightBg}")` }}
-        />
-      </div>
     </section>
   );
 }
